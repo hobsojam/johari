@@ -10,7 +10,7 @@
     "test:browser": "playwright test"
   },
   "dependencies": {
-    "svelte": "^5.57.3"
+    "svelte": "^5.59.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
