@@ -16,6 +16,6 @@
     "@playwright/test": "^1.65.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "vite": "^8.4.1",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
